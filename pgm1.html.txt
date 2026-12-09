@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Event registration</title>
+<style>
+body{
+background-color:yellow;
+font-family:Arial;
+}
+h2{
+background-color:blue;
+text-align:center;
+}
+form{
+background-color:lightblue;
+width:300px;
+padding:200px;
+margin:auto;
+}
+input{
+padding:5px;
+margin:5px;
+}
+button{
+color:brown
+background-color:blue;
+padding:5px;
+}
+</style>
+</head>
+<body>
+<h2>Registration form</h2>
+<form>
+Name:
+<input type="text" placeholder="enter name">
+<br><br>
+email:
+<input type="Email" placeholder="enter email">
+<br><br>
+phone:
+<input type="text" placeholder="enter phone">
+<br><br>
+Address:
+<input type="text" placeholder="enter address">
+<br><br>
+Event:
+<select>
+<option>java</option>
+<option>css</option>
+<optio>html</option>
+<br>
+<br>
+Button:
+<input type="submit" placeholder="value">
+</select>
+</form>
+</body>
+</html>
+
+
+
+
+
+
+
